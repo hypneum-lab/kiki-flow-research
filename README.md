@@ -362,3 +362,7 @@ Built on top of the excellent open-source work of
 [JAX](https://github.com/google/jax),
 [scikit-learn](https://github.com/scikit-learn/scikit-learn), and
 [sentence-transformers](https://github.com/UKPLab/sentence-transformers).
+
+## Agent handoff
+
+See [the project-specific handoff note](docs/agent-handoff-2026-12-27.md) for the next agent.
