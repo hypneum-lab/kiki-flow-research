@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="name">
+  <title id="name">Kiki flow · Hypneum Lab</title>
+  <rect width="128" height="128" rx="30" fill="#0b3944"/><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 48C49 48 49 87 76 87Q95 87 108 68M20 74Q37 74 53 94" stroke="#f7fbff" stroke-width="11"/>
+    <path d="M20 90C48 90 55 37 81 37Q96 37 108 50" stroke="#0b3944" stroke-width="23"/>
+    <path d="M20 90C48 90 55 37 81 37Q96 37 108 50" stroke="#52efd0" stroke-width="11"/>
+    <circle cx="79" cy="62" r="7" fill="#f7fbff"/>
+  </g>
+</svg>

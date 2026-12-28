@@ -27,7 +27,15 @@ Upstream numerical engine of the *dreamOfkiki* research program, part of
 > contents; their preservation does not reinstate the withdrawn claim.
 > Read `ERRATUM.md` before citing any number.
 
+The proximal-operator defect is in the rigorous W2 path. The fast path
+does not call this operator. [ERRATUM.md](ERRATUM.md) lists the other
+solver corrections and links to the rerun outputs.
+
 ---
+
+![Solver provenance · Fast path / Rigorous W2 path. Trace the claim to the solver and the corrected output file.](docs/assets/hypneum-overview.svg)
+
+[Trace the solver and output directory](docs/agent-handoff-2026-12-27.md)
 
 ## What is this?
 
@@ -365,4 +373,4 @@ Built on top of the excellent open-source work of
 
 ## Agent handoff
 
-See [the project-specific handoff note](docs/agent-handoff-2026-12-27.md) for the next agent.
+See [the handoff note](docs/agent-handoff-2026-12-27.md) for the corrected solver paths and outputs.
