@@ -693,14 +693,20 @@ earlier stopping rule):
 Numbers are quoted with their scheme from now on: legacy split (§12),
 entropic explicit (§13–14), entropic implicit (§15). The 2026-10-25
 entropic numbers (sweep 2.72 ± 0.05 bits at (10, ·, 0), excess
-−0.39 bits, paper-scale gap 0.0098 bits) are entropic explicit. They are
-recomputed under the implicit default in PRs that follow; nothing is
-overwritten.
+−0.39 bits, paper-scale gap 0.0098 bits) are entropic explicit. The
+planned recomputation under the implicit default remains on hold (§16).
 
-## 16. The implicit step of PR #50 is insufficient; certified replacement (PROPOSED, 2026-10-27)
+## 16. Implicit solver replacement and failed M5 certification
 
-**Status: PROPOSED — to be validated by the PI after review (Codex and Claude) of the
-replacement PR.**
+**Status update, 2026-12-30.** The replacement proposed on 2026-10-27
+was merged in PR #51 (`31feab6`). The implementation is in the codebase.
+Its [M5 certification test](docs/results/2026-10-30-m5-certify-verdict.md)
+**failed** on 2026-10-30. The
+[rule](docs/prereg/2026-10-30-m5-certify-reading-rule.md) required
+60/60 configurations at γ ≤ 30 to have three converged steps each.
+Only 50/60 met that criterion. Seven of the ten failures were at γ = 30.
+Failure to certify at the specified tolerances and budgets does not
+establish mathematical divergence.
 
 **Finding.** The Codex review of PR #50 (commit `49480e0`) found two
 blocking defects, reproduced by the PI on electron-server.
@@ -743,7 +749,7 @@ Further shortcomings (M1–M6):
 - §15 ("default switched to the implicit treatment") is superseded by this
   section.
 
-**Replacement (PR `fix/implicit-jko-certified`, draft, not merged).** The
+**Replacement (PR #51, merged as `31feab6`).** The
 implicit step now minimises Q_h by Bregman (KL) majorisation-minimisation
 with a line search on Q_h itself.
 
@@ -891,8 +897,16 @@ minutes. The estimated cost of the certified implicit recomputation of
 sweep (a), paper-scale run (b) and preregistration (c) is 8 to 11 days on
 electron-server with 4 workers; it is not launched. The PI decided
 (2026-10-28) to keep the certified implicit step everywhere, with no
-return to the explicit step for γ ≤ 5, and to run the validation M5 first
-after merge. Records: `results/implicit_jko_certified_2026_10_27/`.
+return to the explicit step for γ ≤ 5, and to run M5 before considering
+the paper recomputation.
+
+**Grid result.** The [pooled records](results/implicit_jko_certified_2026_10_27/m5_pooled_20261030/PROVENANCE.txt)
+cover all 96 configurations once. The 36 cases at γ ≥ 50 were descriptive.
+Both energy comparisons held on all [219 computed steps](results/implicit_jko_certified_2026_10_27/m5_pooled_20261030/summary_pooled.txt).
+Neither comparison establishes stationarity. The
+[secondary analysis](results/m5_secondary_2026_10_30/ANALYSIS.md) recorded
+four certificates among the ten primary failures at increased iteration
+budgets. Those results cannot be substituted into the original test.
 
 **Stale commit message.** The message of commit `dd1efde` ends with "it
 is opt-in in practice for gamma >= 10 given its cost". That is superseded

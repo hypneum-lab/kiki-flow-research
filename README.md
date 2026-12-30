@@ -27,6 +27,21 @@ Upstream numerical engine of the *dreamOfkiki* research program, part of
 > contents; their preservation does not reinstate the withdrawn claim.
 > Read `ERRATUM.md` before citing any number.
 
+> [!IMPORTANT]
+> **M5 failed its primary certification criterion on 2026-10-30.**
+> The [reading rule](docs/prereg/2026-10-30-m5-certify-reading-rule.md)
+> required three converged steps in **all 60** configurations at γ ≤ 30.
+> The implicit solver certified **50/60**. The [verdict and ten failures](docs/results/2026-10-30-m5-certify-verdict.md)
+> cover a complete grid of 96 configurations, including 36 descriptive
+> stress cases. The [larger-budget replay](results/m5_secondary_2026_10_30/ANALYSIS.md)
+> certified 4 of the 10 primary failures under different budgets. The
+> original verdict stands. M5 tested the solver. The paper-scale
+> recomputation remains separate and on hold.
+
+The [Gaussian A-JKO check](results/ajko_gaussian_2026_12_30/README.md)
+compares restart and step size on a scalar problem. Its moving-center
+residual cannot certify the original M5 step.
+
 The proximal-operator defect is in the rigorous W2 path. The fast path
 does not call this operator. [ERRATUM.md](ERRATUM.md) lists the other
 solver corrections and links to the rerun outputs.

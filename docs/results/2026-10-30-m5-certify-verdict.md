@@ -1,10 +1,11 @@
 # M5 `certify`: verdict (2026-10-30)
 
-Rule: `docs/prereg/2026-10-30-m5-certify-reading-rule.md`, tag
+Rule: [M5 reading rule](../prereg/2026-10-30-m5-certify-reading-rule.md), tag
 `prereg-m5-certify-20261030` (tag object `61dd69e`, commit `f2f146e`),
 fixed before any configuration with gamma <= 30 had been computed.
 Code executed: `31feab6` (main, clean checkout on both hosts).
-Records: `results/implicit_jko_certified_2026_10_27/m5_pooled_20261030/`.
+Records: [pooling and host provenance](../../results/implicit_jko_certified_2026_10_27/m5_pooled_20261030/PROVENANCE.txt)
+and [step summary](../../results/implicit_jko_certified_2026_10_27/m5_pooled_20261030/summary_pooled.txt).
 
 ## Primary verdict (gamma <= 30, 60 configurations): **failed**
 
@@ -48,9 +49,23 @@ Certified share in the primary stratum by alpha: 19/20 (2), 16/20 (5),
 15/20 (10); by h: 26/30 (0.025), 24/30 (0.05); by seed: 26/30 (500),
 24/30 (501).
 
-Per the rule, these 10 configurations go to the declared secondary
-analysis (budget-only re-run). Its result will be reported next to this
-verdict and does not replace it.
+## Secondary analysis added 2026-12-30 · snapshot of 2026-11-01
+
+The [original verdict of 30 October](https://github.com/hypneum-lab/kiki-flow-research/blob/31d401c20bd575c0abdd0ac30bbe7e087ae830b7/docs/results/2026-10-30-m5-certify-verdict.md)
+predates the secondary results.
+
+The [larger-budget replay](../../results/m5_secondary_2026_10_30/ANALYSIS.md)
+covered all ten primary failures. **Four of ten** were certified with
+the increased budgets. Of the six still uncertified, two were classified
+as budget-limited and four as hitting a precision floor. These diagnostic
+labels were chosen after the first results.
+
+Across both strata, the [per-configuration table](../../results/m5_secondary_2026_10_30/table.md)
+reports 38 of 39 replays complete at that date. The ten certificates
+comprise 4/10 in the primary stratum and 6/28 among completed stress
+replays. The remaining stress case (α = 10, γ = 50, h = 0.05, seed 500)
+had no result in this snapshot. This descriptive replay leaves the
+original **failed (50/60)** verdict unchanged.
 
 ## Stress stratum (gamma >= 50, 36 configurations): descriptive, no verdict
 
@@ -129,9 +144,11 @@ marginal tolerance.
 - Reaching the cap is not by itself a failure: several successful calls
   report 200 000 iterations; the certificate is decided by the residuals.
 
-The secondary re-run will record `inner_error`, as a declared deviation
-from the `31feab6` driver's record format (logging only; solver,
-certificate and tolerances unchanged).
+The secondary replay retained `inner_error` under a
+[declared change to logging and execution hosts](../notes/2026-10-30-m5-secondary-inner-error-deviation.md).
+The [instrumented check of index 68](../../results/m5_secondary_2026_10_30/anomaly/macm3_primary_log_excerpt.txt)
+documents the failing call. The solver, certificate and tolerances
+remained unchanged.
 
 ## Scope
 

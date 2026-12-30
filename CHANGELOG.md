@@ -2,6 +2,14 @@
 
 All notable releases of `kiki-flow-research`. Dates in YYYY-MM-DD.
 
+## [Unreleased] — 2026-12-30 (M5 documentation)
+
+- Updated the README and erratum §16 after the merge of PR #51. The
+  [M5 primary criterion failed](docs/results/2026-10-30-m5-certify-verdict.md)
+  on 2026-10-30 with 50/60 certified and 60/60 required. The verdict now
+  links the descriptive replay at higher budgets. Earlier entries retain
+  their dates. No solver, frozen rule, paper figure or result file changed.
+
 ## [Unreleased] — 2026-11-15 (text withdrawals, issue #69)
 
 ### Changed

@@ -4,6 +4,17 @@ The repository has three tracks: T1 performance, T2 paper reproduction and T3 de
 
 ## Before extending a claim
 
+**Update, 2026-12-30.** [M5 failed](results/2026-10-30-m5-certify-verdict.md)
+at the original budgets (50/60 configurations certified at γ ≤ 30,
+60/60 required). The [secondary replay](../results/m5_secondary_2026_10_30/ANALYSIS.md)
+is descriptive. Keep the primary count intact. The solver merge, the
+certification test and a paper-scale recomputation are distinct decisions.
+The last remains on hold pending an investigator decision.
+
+For the [separate Gaussian check G1](../results/ajko_gaussian_2026_12_30/README.md),
+distinguish the moving proximal center from the original one. Its
+energy law and evaluation budget are specific to that check.
+
 Read `ERRATUM.md` first. It lists the withdrawn claims and corrected outputs. For paper changes, use the corrected solver and a named output directory. Keep the published seeds and track boundaries. Do not edit generated statistics or paper JSON by hand.
 
 ## Validation path
