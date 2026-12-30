@@ -42,6 +42,11 @@ The [Gaussian A-JKO check](results/ajko_gaussian_2026_12_30/README.md)
 compares restart and step size on a scalar problem. Its moving-center
 residual cannot certify the original M5 step.
 
+The [I1 fixed-center pilot](results/flow_i1_2026_12_30/README.md)
+retained all certificates on eight selected primary cases. Inertial
+initialization used 2.44% more scaling iterations, with no winning
+case. The existing warm start remains in place.
+
 The proximal-operator defect is in the rigorous W2 path. The fast path
 does not call this operator. [ERRATUM.md](ERRATUM.md) lists the other
 solver corrections and links to the rerun outputs.

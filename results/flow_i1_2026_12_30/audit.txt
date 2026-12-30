@@ -1,0 +1,98 @@
+2759b18e11bfe0784c278f3bf2a1fbbafb6dae969dea61f2f10b5c93fa5eb022  audit_i1.py
+audit_i1.py: OK
+Wed Dec 30 10:45:14 UTC 2026
+B R I S
+0 65373 68898 68913 68899 cert 1 1 1 active 52 check 1
+1 65818 69714 69725 69715 cert 1 1 1 active 52 check 1
+2 84717 89630 89639 89628 cert 1 1 1 active 72 check 1
+3 89015 93855 93917 93845 cert 1 1 1 active 76 check 1
+4 110849 115489 115504 115483 cert 1 1 1 active 116 check 1
+5 475670 478739 479070 478808 cert 1 1 1 active 84 check 1
+6 237954 240965 240972 240970 cert 1 1 1 active 76 check 1
+7 210220 215073 215073 215098 cert 1 1 1 active 160 check 1
+8 1121883 1145214 1145115 1145129 cert 1 1 1 active 1340 check 1
+9 488295 496205 496157 496185 cert 1 1 1 active 368 check 1
+primary
+B 1339616 gain/median/wins 0.0 0.0 0
+cert calls active anchored cap fallback seconds 8 1296 0 61 0 0 137.0410097409997
+max TV/KKT/log/inner_L1/inner_log 0 9.919261101699883e-07 9.822379464452524e-06 8.782731486522977e-14 1.354472090042691e-13
+R 1372363 gain/median/wins -0.024445064854406118 -0.0478900442264637 0
+cert calls active anchored cap fallback seconds 8 1296 688 61 0 0 136.77689436899993
+max TV/KKT/log/inner_L1/inner_log 1.3541251453474956e-14 9.919261093928322e-07 9.822379446244867e-06 8.782731486522977e-14 1.354472090042691e-13
+I 1372813 gain/median/wins -0.024780982012755803 -0.0480724300986175 0
+cert calls active anchored cap fallback seconds 8 1296 688 61 0 0 133.4434295770003
+max TV/KKT/log/inner_L1/inner_log 1.3989677472014961e-14 9.919261071654473e-07 9.822379449353491e-06 8.782731486522977e-14 1.305622276959184e-13
+S 1372446 gain/median/wins -0.024507022908057285 -0.04787062880039905 0
+shadow failed 0 max TV 1.3541251453474956e-14
+PRIMARY STOP
+sensitivity
+B 1610178 gain/median/wins 0.0 0.0 0
+cert calls active anchored cap fallback seconds 2 2116 0 48 0 0 135.91428396700007
+max TV/KKT/log/inner_L1/inner_log 0 9.956913663922498e-07 9.040996412856828e-06 7.532321120995444e-14 1.412203687323199e-13
+R 1641419 gain/median/wins -0.019402202737833996 -0.01849775503680484 0
+cert calls active anchored cap fallback seconds 2 2116 1708 48 0 0 101.11747368600004
+max TV/KKT/log/inner_L1/inner_log 2.0919030396804317e-14 9.95691365376786e-07 9.040996418185898e-06 7.346206976066583e-14 1.3722356584366935e-13
+I 1641272 gain/median/wins -0.019310908483409994 -0.018404482172844183 0
+cert calls active anchored cap fallback seconds 2 2116 1708 48 0 0 104.41667950899989
+max TV/KKT/log/inner_L1/inner_log 2.0919030396804317e-14 9.956913658399572e-07 9.04099641196865e-06 6.812259090160921e-14 1.3944401189291966e-13
+S 1641314 gain/median/wins -0.01933699255610244 -0.01843939287528762 0
+shadow failed 0 max TV 1.341006299060421e-14
+AUDIT_OK
+group 8
+B #steps 24 work 1339616 strict checks 24 Qdiff 0.0
+R #steps 24 work 1372363 strict checks 24 Qdiff 2.969846590872294e-14
+I #steps 24 work 1372813 strict checks 24 Qdiff 5.029310301551959e-14
+S 1372446
+identical R centers 24
+pair 0 delta R I 3525 3540 rate R % -5.3921
+pair 1 delta R I 3896 3907 rate R % -5.9194
+pair 2 delta R I 4913 4922 rate R % -5.7993
+pair 3 delta R I 4840 4902 rate R % -5.4373
+pair 4 delta R I 4640 4655 rate R % -4.1859
+pair 5 delta R I 3069 3400 rate R % -0.6452
+pair 6 delta R I 3011 3018 rate R % -1.2654
+pair 7 delta R I 4853 4853 rate R % -2.3085
+by step B R I [[398859, 410084, 410084], [659959, 669757, 670135], [280798, 292522, 292594]]
+group 2
+B #steps 6 work 1610178 strict checks 6 Qdiff 0.0
+R #steps 6 work 1641419 strict checks 6 Qdiff 1.6608936448392342e-13
+I #steps 6 work 1641272 strict checks 6 Qdiff 2.6911806116913795e-13
+S 1641314
+identical R centers 6
+pair 8 delta R I 23331 23232 rate R % -2.0796
+pair 9 delta R I 7910 7862 rate R % -1.6199
+by step B R I [[369198, 370051, 370051], [108361, 111663, 111642], [1132619, 1159705, 1159579]]
+CASES [0, 1, 2, 3, 4, 5, 6, 7] steps 24
+R work > B 24
+I work > B 24
+S work > B 24
+R active steps 24
+calls exact equality B:R:I 24
+anchored exact equality B:R:I 24
+outer_iterations exact equality B:R:I 24
+status exact equality B:R:I 24
+Q_explicit exact equality B:R:I 11
+end exact equality B:R:I 3
+R-B work 32747
+S-B work 32830
+I-B work 33197
+S vs R absolute max diff steps 69
+min F decrease 0.07250206430183875
+min Q decrease 4.787945507844782e-06
+CASES [8, 9] steps 6
+R work > B 6
+I work > B 6
+S work > B 6
+R active steps 6
+calls exact equality B:R:I 6
+anchored exact equality B:R:I 6
+outer_iterations exact equality B:R:I 6
+status exact equality B:R:I 6
+Q_explicit exact equality B:R:I 2
+end exact equality B:R:I 0
+R-B work 31241
+S-B work 31136
+I-B work 31094
+S vs R absolute max diff steps 58
+min F decrease 2.6574394772855143
+min Q decrease 0.0023533211968684853
