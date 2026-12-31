@@ -66,9 +66,10 @@ solves the JKO scheme numerically on commodity Apple Silicon, extracts
 a compact neural surrogate for streaming inference, and integrates with
 existing MoE-LoRA routers through an advisory-only callback.
 
-See the [design spec](docs/superpowers/specs/2026-04-17-kiki-flow-core-design.md)
-for the full formalism and the [draft paper](paper/main.pdf) for the
-quantitative results over five seeds.
+For the implemented JKO step, see the [master equation](kiki_flow_core/master_equation.py)
+and [transport operators](kiki_flow_core/wasserstein_ops.py). The
+[draft paper](paper/main.pdf) records the historical five-seed analysis.
+Read the [erratum](ERRATUM.md) before citing any quantitative result.
 
 ## Three parallel tracks
 
